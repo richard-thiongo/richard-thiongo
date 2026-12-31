@@ -1,48 +1,19 @@
-<div align="center">
-
 ## 📌 Pinned Projects
 
 <!-- PINNED-PROJECTS:START -->
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/richard-thiongo/SMS-App">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=SMS-App&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="SMS-App" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/richard-thiongo/MetaBoom">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MetaBoom&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MetaBoom" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/richard-thiongo/MovieStore">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MovieStore&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MovieStore" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/richard-thiongo/Mouse-Project">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=Mouse-Project&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="Mouse-Project" />
-      </a>
-    </td>
-  </tr>
-</table>
+- **[SMS-App](https://github.com/richard-thiongo/SMS-App)** — A Google Messages replacement with dual-SIM support, quick OTP copying, inline replies, and M-Pesa balance blurring.
+- **[MetaBoom](https://github.com/richard-thiongo/MetaBoom)** — An offline-first Android app that extracts camera, stream, and GPS metadata from photos and videos.
+- **[MovieStore](https://github.com/richard-thiongo/MovieStore)** — A local-first Windows media library and video player with thumbnails, subtitles, and VLC fallback.
+- **[Mouse-Project](https://github.com/richard-thiongo/Mouse-Project)** — Adds mouse gestures for window navigation, clipboard pasting, and launching apps.
 <!-- PINNED-PROJECTS:END -->
+
+<div align="center">
 
 <br />
 
-<!-- ================= TOTAL CONTRIBUTIONS ================= -->
 <a href="https://github.com/richard-thiongo">
-  <img height="135" src="https://streak-stats.demolab.com/?user=richard-thiongo&hide_current_streak=true&hide_longest_streak=true&background=0f233a&border=1e3a5f&stroke=1e3a5f&ring=2dd4bf&fire=2dd4bf&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=2dd4bf&sideLabels=2dd4bf&dates=94a3b8&border_radius=8" alt="Total Contributions" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=richard-thiongo&hide_current_streak=true&hide_longest_streak=true&background=0f233a&border=1e3a5f&stroke=1e3a5f&ring=2dd4bf&fire=2dd4bf&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=2dd4bf&sideLabels=2dd4bf&dates=94a3b8&border_radius=8&card_width=700" alt="Total Contributions" />
 </a>
-
-<br /><br />
-
-<!-- ================= GITHUB STATS & LANGUAGES ================= -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=richard-thiongo&show_icons=true&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Richard's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richard-thiongo&layout=compact&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Top Languages" />
 
 </div>
 

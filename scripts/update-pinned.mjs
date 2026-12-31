@@ -21,9 +21,8 @@ async function fetchPinnedRepos(username) {
           nodes {
             ... on Repository {
               name
-              owner {
-                login
-              }
+              description
+              url
             }
           }
         }
@@ -53,44 +52,13 @@ async function fetchPinnedRepos(username) {
   return (json.data?.user?.pinnedItems?.nodes || []).filter(Boolean);
 }
 
-function buildCardCell(repo, colspan = 1) {
-  const owner = repo.owner.login;
-  const name = repo.name;
-  const repoUrl = `https://github.com/${owner}/${name}`;
-  const cardUrl =
-    `https://github-readme-stats.vercel.app/api/pin/` +
-    `?username=${encodeURIComponent(owner)}` +
-    `&repo=${encodeURIComponent(name)}` +
-    `&bg_color=0f233a` +
-    `&title_color=2dd4bf` +
-    `&text_color=e2e8f0` +
-    `&icon_color=2dd4bf` +
-    `&border_color=1e3a5f` +
-    `&border_radius=8`;
-  const widthAttr = colspan === 2 ? '50%' : '100%';
-  const colspanAttr = colspan > 1 ? ` colspan="${colspan}"` : "";
-
-  return [
-    `    <td align="center" width="${colspan === 2 ? "100%" : "50%"}"${colspanAttr}>`,
-    `      <a href="${repoUrl}">`,
-    `        <img width="${widthAttr}" src="${cardUrl}" alt="${name}" />`,
-    `      </a>`,
-    `    </td>`,
-  ].join("\n");
-}
-
-function buildTable(repos) {
-  const rows = [];
-  for (let i = 0; i < repos.length; i += 2) {
-    const first = repos[i];
-    const second = repos[i + 1];
-    if (second) {
-      rows.push(["  <tr>", buildCardCell(first), buildCardCell(second), "  </tr>"].join("\n"));
-    } else {
-      rows.push(["  <tr>", buildCardCell(first, 2), "  </tr>"].join("\n"));
-    }
-  }
-  return ["<table>", ...rows, "</table>"].join("\n");
+function buildList(repos) {
+  return repos
+    .map((repo) => {
+      const description = repo.description?.trim() || "No description provided.";
+      return `- **[${repo.name}](${repo.url})** — ${description}`;
+    })
+    .join("\n");
 }
 
 async function main() {
@@ -109,11 +77,11 @@ async function main() {
     throw new Error(`Could not find ${START_MARKER} ... ${END_MARKER} markers in README.md.`);
   }
 
-  const tableHtml = buildTable(repos);
+  const listMarkdown = buildList(repos);
   const updated =
     readme.slice(0, startIdx + START_MARKER.length) +
     "\n" +
-    tableHtml +
+    listMarkdown +
     "\n" +
     readme.slice(endIdx);
 
