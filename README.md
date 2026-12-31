@@ -1,34 +1,48 @@
 <div align="center">
 
-<!-- ================= GITHUB PINNED REPOS ================= -->
-<a href="https://github.com/richard-thiongo/SMS-App">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=SMS-App&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="SMS-App" />
-</a>
-<a href="https://github.com/richard-thiongo/MetaBoom">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MetaBoom&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MetaBoom" />
-</a>
+## 📌 Pinned Projects
+
+<!-- PINNED-PROJECTS:START -->
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/richard-thiongo/SMS-App">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=SMS-App&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="SMS-App" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/richard-thiongo/MetaBoom">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MetaBoom&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MetaBoom" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/richard-thiongo/MovieStore">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MovieStore&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MovieStore" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/richard-thiongo/Mouse-Project">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=Mouse-Project&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="Mouse-Project" />
+      </a>
+    </td>
+  </tr>
+</table>
+<!-- PINNED-PROJECTS:END -->
 
 <br />
 
-<a href="https://github.com/richard-thiongo/MovieStore">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=MovieStore&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="MovieStore" />
-</a>
-<a href="https://github.com/richard-thiongo/Mouse-Project">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=richard-thiongo&repo=Mouse-Project&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8" alt="Mouse-Project" />
-</a>
-
-<br /><br />
-
-<!-- ================= GITHUB STREAK BAR ================= -->
+<!-- ================= TOTAL CONTRIBUTIONS ================= -->
 <a href="https://github.com/richard-thiongo">
-  <img width="96%" src="https://streak-stats.demolab.com/?user=richard-thiongo&background=0f233a&border=1e3a5f&stroke=1e3a5f&ring=2dd4bf&fire=2dd4bf&currStreakNum=ffffff&sideNums=e2e8f0&currStreakLabel=2dd4bf&sideLabels=94a3b8&dates=94a3b8&border_radius=8" alt="GitHub Streak" />
+  <img height="135" src="https://streak-stats.demolab.com/?user=richard-thiongo&hide_current_streak=true&hide_longest_streak=true&background=0f233a&border=1e3a5f&stroke=1e3a5f&ring=2dd4bf&fire=2dd4bf&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=2dd4bf&sideLabels=2dd4bf&dates=94a3b8&border_radius=8" alt="Total Contributions" />
 </a>
 
 <br /><br />
 
 <!-- ================= GITHUB STATS & LANGUAGES ================= -->
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=richard-thiongo&show_icons=true&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Richard's GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richard-thiongo&layout=compact&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=richard-thiongo&show_icons=true&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&icon_color=2dd4bf&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Richard's GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richard-thiongo&layout=compact&bg_color=0f233a&title_color=2dd4bf&text_color=e2e8f0&border_color=1e3a5f&border_radius=8&hide_border=false" alt="Top Languages" />
 
 </div>
 
