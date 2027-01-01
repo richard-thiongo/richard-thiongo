@@ -1,10 +1,11 @@
 ## 📌 Pinned Projects
 
 <!-- PINNED-PROJECTS:START -->
-- **[SMS-App](https://github.com/richard-thiongo/SMS-App)** — A Google Messages replacement with dual-SIM support, quick OTP copying, inline replies, and M-Pesa balance blurring.
-- **[MetaBoom](https://github.com/richard-thiongo/MetaBoom)** — An offline-first Android app that extracts camera, stream, and GPS metadata from photos and videos.
-- **[MovieStore](https://github.com/richard-thiongo/MovieStore)** — A local-first Windows media library and video player with thumbnails, subtitles, and VLC fallback.
-- **[Mouse-Project](https://github.com/richard-thiongo/Mouse-Project)** — Adds mouse gestures for window navigation, clipboard pasting, and launching apps.
+- **[Mouse-Project.](https://github.com/richard-thiongo/Mouse-Project.)** — I customized mouse shortcuts using python for myself.
+- **[MyMenu](https://github.com/richard-thiongo/MyMenu)** — This is a website for online menus for restaurants and cafes that can be accessed by a QR code.
+- **[MovieStore](https://github.com/richard-thiongo/MovieStore)** — A manager for movies .
+- **[MetaBoom](https://github.com/richard-thiongo/MetaBoom)** — This app helps to scan images and videos and extracts metadata from them.
+- **[SMS-App](https://github.com/richard-thiongo/SMS-App)** — An SMS app I built to replace Google Messages for myself.
 <!-- PINNED-PROJECTS:END -->
 
 <div align="center">
